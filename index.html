@@ -1,0 +1,1559 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+    <!-- Meta -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <meta name="author" content="Awaiken">
+    <!-- Page Title -->
+    <title>novalineexpress</title>
+    <!-- Favicon Icon -->
+    <link rel="shortcut icon" type="image/x-icon" href="images/favicon.png">
+    <!-- Google Fonts Css-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&display=swap" rel="stylesheet">
+    <!-- Bootstrap Css -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" media="screen">
+    <!-- SlickNav Css -->
+    <link href="css/slicknav.min.css" rel="stylesheet">
+    <!-- Swiper Css -->
+    <link rel="stylesheet" href="css/swiper-bundle.min.css">
+    <!-- Font Awesome Icon Css-->
+    <link href="css/all.css" rel="stylesheet" media="screen">
+    <!-- Animated Css -->
+    <link href="css/animate.css" rel="stylesheet">
+    <!-- Magnific Popup Core Css File -->
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <!-- Mouse Cursor Css File -->
+    <link rel="stylesheet" href="css/mousecursor.css">
+    <!-- Main Custom Css -->
+    <link href="css/custom.css" rel="stylesheet" media="screen">
+</head>
+
+<body>
+
+    <!-- Preloader Start -->
+    <div class="preloader">
+        <div class="loading-container">
+            <div class="loading"></div>
+            <div id="loading-icon"><img src="images/logo.png" alt="" style="height: 150px; width: 150;"></div>
+        </div>
+    </div>
+    <!-- Preloader End -->
+
+    <!-- Header Start -->
+<header class="main-header">
+    <div class="header-sticky">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <!-- Logo Start -->
+                <a class="navbar-brand" href="./">
+                    <img src="images/logo.png" alt="NOVALINE EXPRESS Logo" style="max-height: 100px; width: auto;">
+                </a>
+                <!-- Logo End -->
+
+                <!-- Main Menu Start -->
+                <div class="collapse navbar-collapse main-menu">
+                    <div class="nav-menu-wrapper">
+                        <ul class="navbar-nav mr-auto" id="menu">
+                            <li class="nav-item"><a class="nav-link" href="./">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#coaches">Coaches</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#contact">Membership</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <!-- Header Btn Start -->
+                    <div class="header-btn d-inline-flex">
+                        <a href="tel:+254700000000" class="btn-phone"><i class="fa-solid fa-phone-volume"></i>+254 700 000 000</a>
+                        <a href="#" class="btn-default">Book Now</a>
+                    </div>
+                    <!-- Header Btn End -->
+                </div>
+                <!-- Main Menu End -->
+                <div class="navbar-toggle"></div>
+            </div>
+        </nav>
+        <div class="responsive-menu"></div>
+    </div>
+</header>
+<!-- Header End -->
+
+<style>
+/* PERMANENT FIX - Force ALL hero text to white */
+.hero-slide .section-title h3,
+.hero-slide .section-title h1,
+.hero-slide .section-title h1 span,
+.hero-slide .section-title p,
+.hero-slide .section-title h1 span[style*="color"],
+.hero-slide .section-title span {
+    color: #ffffff !important;
+    background: transparent !important;
+    -webkit-text-fill-color: #ffffff !important;
+}
+
+/* Override any possible gradient or background styles */
+.hero-slide .section-title h1 span {
+    background: none !important;
+    -webkit-background-clip: unset !important;
+    background-clip: unset !important;
+    text-shadow: none !important;
+}
+
+/* Dark overlay for hero images */
+.hero-slider-image {
+    position: relative;
+}
+
+.hero-slider-image::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 1;
+}
+
+.hero-slider-image img {
+    position: relative;
+    z-index: 0;
+}
+
+.hero-section {
+    position: relative;
+    z-index: 2;
+}
+
+/* Navbar styling */
+.main-header .navbar .container-fluid {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    padding: 0 20px;
+}
+
+.main-header .navbar-brand {
+    margin-right: 30px;
+    flex-shrink: 0;
+}
+
+.main-header .navbar-collapse {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    flex-grow: 1;
+}
+
+.main-header .nav-menu-wrapper {
+    flex-grow: 0;
+    margin-right: auto;
+}
+
+.main-header .navbar-nav {
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+}
+
+.main-header .header-btn {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-shrink: 0;
+}
+</style>
+
+<!-- Hero Section Start -->
+<div class="hero bg-section hero-slider-layout">
+    <div class="swiper">
+        <div class="swiper-wrapper">
+            <!-- Hero Slide 1 -->
+            <div class="swiper-slide">
+                <div class="hero-slide">
+                    <!-- Slider Image Start -->
+                    <div class="hero-slider-image">
+                        <img src="images/ninterior.png" alt="NOVALINE EXPRESS Premium Coach">
+                    </div>
+                    <!-- Slider Image End -->
+
+                    <!-- Hero Section Start -->
+                    <div class="hero-section">
+                        <div class="container-fluid">
+                            <div class="row">
+                                <div class="col-lg-12">
+                                    <!-- Hero Content Start -->
+                                    <div class="hero-content">
+                                        <!-- Section Title Start -->
+                                        <div class="section-title">
+                                            <h3 class="wow fadeInUp">Welcome to NOVALINE EXPRESS.</h3>
+                                            <h1 class="wow fadeInUp" data-wow-delay="0.2s">Premium Travel <span>Reimagined</span></h1>
+                                            <p class="wow fadeInUp" data-wow-delay="0.4s">Experience airline comfort on the road with our FlightLevel coaches. Luxury travel between Nairobi and Meru with premium amenities and exceptional service.</p>
+                                        </div>
+                                        <!-- Section Title End -->
+
+                                        <!-- Hero Button Start -->
+                                        <div class="hero-btn wow fadeInUp" data-wow-delay="0.6s">
+                                            <a href="#booking" class="btn-default">Book Your Seat</a>
+                                            <a href="#coaches" class="btn-default btn-highlighted">View Our Coaches</a>
+                                        </div>
+                                        <!-- Hero Button End -->
+                                    </div>
+                                    <!-- Hero Content End -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Hero Section End -->
+                </div>
+            </div>
+            <!-- Hero Slide End -->
+
+            <!-- Hero Slide 2 -->
+            <div class="swiper-slide">
+                <div class="hero-slide">
+                    <!-- Slider Image Start -->
+                    <div class="hero-slider-image">
+                        <img src="images/ntrack.png" alt="NOVALINE EXPRESS Luxury Interior">
+                    </div>
+                    <!-- Slider Image End -->
+
+                    <!-- Hero Section Start -->
+                    <div class="hero-section">
+                        <div class="container-fluid">
+                            <div class="row">
+                                <div class="col-lg-12">
+                                    <!-- Hero Content Start -->
+                                    <div class="hero-content">
+                                        <!-- Section Title Start -->
+                                        <div class="section-title">
+                                            <h3 class="wow fadeInUp">FlightLevel Experience</h3>
+                                            <h1 class="wow fadeInUp" data-wow-delay="0.2s">Luxury That <span>Moves You</span></h1>
+                                            <p class="wow fadeInUp" data-wow-delay="0.4s">WiFi, entertainment, gourmet meals, and premium seating. Travel in style with Kenya's premier coach service, expanding to more regions soon.</p>
+                                        </div>
+                                        <!-- Section Title End -->
+
+                                        <!-- Hero Button Start -->
+                                        <div class="hero-btn wow fadeInUp" data-wow-delay="0.6s">
+                                            <a href="#membership" class="btn-default">Elite Membership</a>
+                                            <a href="#routes" class="btn-default btn-highlighted">View Schedule</a>
+                                        </div>
+                                        <!-- Hero Button End -->
+                                    </div>
+                                    <!-- Hero Content End -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Hero Section End -->
+                </div>
+            </div>
+            <!-- Hero Slide End -->
+        </div>
+        <div class="hero-pagination"></div>
+    </div>
+</div>
+<!-- Hero Section End -->
+
+    <!-- About Us Section Start -->
+<div class="about-us">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <!-- About Us Image Start -->
+                <div class="about-us-images">
+                    <!-- About Us Img Start -->
+                    <div class="about-us-img-1">
+                        <figure class="image-anime">
+                            <img src="https://i.pinimg.com/1200x/2a/d0/34/2ad0348e75ac8050a317567e657a859f.jpg" alt="NOVALINE EXPRESS Coach Exterior">
+                        </figure>
+                    </div>
+                    <!-- About Us Img End -->
+
+                    <!-- About Us Img Start -->
+                    <div class="about-us-img-2">
+                        <figure class="image-anime">
+                            <img src="https://i.pinimg.com/736x/aa/73/ea/aa73ea2a2447efbd825839ae1c6075fd.jpg" alt="NOVALINE EXPRESS Premium Interior" style="height: ;">
+                        </figure>
+                    </div>
+                    <!-- About Us Img End -->
+
+                    <!-- About Experience Box Start -->
+                    <div class="about-experience-box">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-crown fa-2xl" style="color: #FFD700;"></i>
+                        </div>
+
+                        <div class="about-experience-content">
+                            <h3><span class="counter">5</span>+ years of excellence</h3>
+                        </div>
+                    </div>
+                    <!-- About Experience Box End -->
+
+                    <!-- Company Review Start -->
+                    <div class="company-review">
+                        <h3><i class="fa-solid fa-star" style="color: #FFD700;"></i> 5000+ satisfied passengers</h3>
+                    </div>
+                    <!-- Company Review End -->
+                </div>
+                <!-- About Us Image End -->
+            </div>
+
+            <div class="col-lg-6">
+                <!-- About Us Content Start -->
+                <div class="about-us-content">
+                    <!-- Section Title Start -->
+                    <div class="section-title">
+                        <h3 class="wow fadeInUp">about us</h3>
+                        <h2 class="wow fadeInUp" data-wow-delay="0.2s">Premium Travel <span>Experience Redefined</span></h2>
+                        <p class="wow fadeInUp" data-wow-delay="0.4s">NOVALINE EXPRESS brings airline-level luxury to road travel. We operate premium FlightLevel coaches on the Nairobi-Meru route, with plans to expand nationwide soon.</p>
+                    </div>
+                    <!-- Section Title End -->
+
+                    <!-- About Us List Start -->
+                    <div class="about-us-list wow fadeInUp" data-wow-delay="0.6s">
+                        <ul>
+                            <li><i class="fa-solid fa-check-circle" style="color: #28a745;"></i> FlightLevel comfort with recliner seats</li>
+                            <li><i class="fa-solid fa-check-circle" style="color: #28a745;"></i> Onboard WiFi and entertainment</li>
+                            <li><i class="fa-solid fa-check-circle" style="color: #28a745;"></i> Gourmet meal service</li>
+                            <li><i class="fa-solid fa-check-circle" style="color: #28a745;"></i> Climate-controlled cabins</li>
+                        </ul>
+                    </div>
+                    <!-- About Us List End -->
+
+                    <!-- About Us Body Start -->
+                    <div class="about-us-body">
+                        <!-- About Company Client Start -->
+                        <div class="about-comapny-client wow fadeInUp" data-wow-delay="0.8s">
+                            <!-- Company Client Images Start -->
+<div class="company-client-images">
+    <div class="client-image">
+        <figure class="image-anime">
+            <img src="https://api.dicebear.com/7.x/adventurer/svg?seed=King&backgroundColor=000000&size=150" alt="Happy Passenger">
+        </figure>
+    </div>
+    <div class="client-image">
+        <figure class="image-anime">
+            <img src="https://api.dicebear.com/7.x/adventurer/svg?seed=Queen&backgroundColor=000000&size=150" alt="Happy Passenger">
+        </figure>
+    </div>
+    <div class="client-image">
+        <figure class="image-anime">
+            <img src="https://api.dicebear.com/7.x/adventurer/svg?seed=Prince&backgroundColor=000000&size=150" alt="Happy Passenger">
+        </figure>
+    </div>
+    <div class="client-image">
+        <figure class="image-anime">
+            <img src="https://api.dicebear.com/7.x/adventurer/svg?seed=Princess&backgroundColor=000000&size=150" alt="Happy Passenger">
+        </figure>
+    </div>
+    <div class="client-image">
+        <figure class="image-anime">
+            <img src="https://api.dicebear.com/7.x/adventurer/svg?seed=Hero&backgroundColor=000000&size=150" alt="Happy Passenger">
+        </figure>
+    </div>
+</div>
+<!-- Company Client Images End -->
+                            <!-- Company Client Images End -->
+
+                            <!-- Company Client Counter Start -->
+                            <div class="company-client-counter">
+                                <p>Join our <span>5000</span>+ satisfied passengers <i class="fa-solid fa-face-smile"></i></p>
+                            </div>
+                            <!-- Company Client Counter End -->
+                        </div>
+                        <!-- About Company Client End -->
+
+                        <!-- About Company Result Start -->
+                        <div class="about-company-result wow fadeInUp" data-wow-delay="0.8s">
+                            <div class="icon-box">
+                                <i class="fa-solid fa-medal fa-2xl" style="color: #FFD700;"></i>
+                            </div>
+
+                            <div class="company-result-content">
+                                <h3>Premium Service</h3>
+                                <p>Award winning comfort</p>
+                            </div>
+                        </div>
+                        <!-- About Company Result End -->
+                    </div>
+                    <!-- About Us Body End -->
+
+                    <!-- About Us Footet Start -->
+                    <div class="about-us-footer wow fadeInUp" data-wow-delay="1s">
+                        <a href="about.html" class="btn-default">learn more <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <!-- About Us Footet End -->
+                </div>
+                <!-- About Us Content End -->
+            </div>
+        </div>
+    </div>
+</div>
+<!-- About Us Section End -->
+
+<!-- Our Service Start -->
+<div class="our-service bg-section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-5">
+                <!-- Service Content Start -->
+                <div class="service-content">
+                    <!-- Section Title Start -->
+                    <div class="section-title">
+                        <h3 class="wow fadeInUp">our fleet</h3>
+                        <h2 class="wow fadeInUp" data-wow-delay="0.25s">Premium Coach <span style="color: #ffffff !important; background: none !important; -webkit-text-fill-color: #ffffff !important;">Selection</span></h2>
+                        <p class="wow fadeInUp" data-wow-delay="0.5s">Choose from our range of FlightLevel coaches, each designed for maximum comfort and luxury on your journey between Nairobi and Meru.</p>
+                    </div>
+                    <!-- Section Title End -->
+
+                    <!-- Service Btn Start -->
+                    <div class="service-btn wow fadeInUp" data-wow-delay="0.75s">
+                        <a href="coaches.html" class="btn-default">view all coaches <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <!-- Service Btn End -->
+                </div>
+                <!-- Service Content End -->
+            </div>
+
+            <div class="col-lg-7">
+                <!-- Service Item List Start -->
+                <div class="service-item-list">
+                    <!-- Service Item Start -->
+                    <div class="service-item wow fadeInUp">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-gem fa-2xl" style="color: #ffffff;"></i>
+                        </div>
+
+                        <div class="service-item-content">
+                            <h3>NOVALINE PRO</h3>
+                            <p>Executive class with 24 recliner seats, personal entertainment, and premium service.</p>
+                        </div>
+                    </div>
+                    <!-- Service Item Start -->
+
+                    <!-- Service Item Start -->
+                    <div class="service-item wow fadeInUp" data-wow-delay="0.2s">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-star fa-2xl" style="color: #ffffff;"></i>
+                        </div>
+
+                        <div class="service-item-content">
+                            <h3>NOVALINE PLUS</h3>
+                            <p>Premium economy with WiFi, complimentary meals, and extra legroom for comfort.</p>
+                        </div>
+                    </div>
+                    <!-- Service Item Start -->
+
+                    <!-- Service Item Start -->
+                    <div class="service-item wow fadeInUp" data-wow-delay="0.4s">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-bus-simple fa-2xl" style="color: #ffffff;"></i>
+                        </div>
+
+                        <div class="service-item-content">
+                            <h3>NOVALINE CLASSIC</h3>
+                            <p>Standard premium with comfortable seating, AC, and charging ports for all devices.</p>
+                        </div>
+                    </div>
+                    <!-- Service Item Start -->
+
+                    <!-- Service Item Start -->
+                    <div class="service-item wow fadeInUp" data-wow-delay="0.6s">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-location-dot fa-2xl" style="color: #ffffff;"></i>
+                        </div>
+
+                        <div class="service-item-content">
+                            <h3>Live Tracking</h3>
+                            <p>Real-time GPS tracking of your coach with ETA updates and arrival notifications.</p>
+                        </div>
+                    </div>
+                    <!-- Service Item Start -->
+
+                    <!-- Service Item Start -->
+                    <div class="service-item wow fadeInUp" data-wow-delay="0.8s">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-ticket fa-2xl" style="color: #ffffff;"></i>
+                        </div>
+
+                        <div class="service-item-content">
+                            <h3>Online Booking</h3>
+                            <p>Easy seat selection, secure payments via MPesa, and instant mobile tickets.</p>
+                        </div>
+                    </div>
+                    <!-- Service Item Start -->
+
+                    <!-- Service Item Start -->
+                    <div class="service-item wow fadeInUp" data-wow-delay="1s">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-credit-card fa-2xl" style="color: #ffffff;"></i>
+                        </div>
+
+                        <div class="service-item-content">
+                            <h3>Elite Membership</h3>
+                            <p>KES 1M annual membership with unlimited travel and exclusive premium benefits.</p>
+                        </div>
+                    </div>
+                    <!-- Service Item Start -->
+                </div>
+                <!-- Service Item List End -->
+
+                <!-- Service Footer Start -->
+                <div class="service-footer wow fadeInUp" data-wow-delay="0.25s">
+                    <p><span>special</span> Book 4 trips get 1 free for Elite Members. <a href="#" style="color: #ffffff !important;">learn more <i class="fa-solid fa-arrow-right" style="color: #ffffff !important;"></i></a></p>
+                </div>
+                <!-- Service Footer Start -->
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Our Service End -->
+
+    <!-- Our Potential Start -->
+<div class="our-potential">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6">
+                <!-- Our Potential Content Start -->
+                <div class="our-potential-content">
+                    <!-- Section Title Start -->
+                    <div class="section-title">
+                        <h3 class="wow fadeInUp">why choose us</h3>
+                        <h2 class="wow fadeInUp" data-wow-delay="0.25s">Unmatched <span>Travel Experience</span></h2>
+                        <p class="wow fadeInUp" data-wow-delay="0.5s">We combine luxury, technology, and exceptional service to deliver a travel experience that rivals first-class air travel on the Nairobi-Meru route.</p>
+                    </div>
+                    <!-- Section Title End -->
+
+                    <!-- Our Potential Counter Start -->
+                    <div class="our-potential-counter">
+                        <!-- Potential Counter Item Start -->
+                        <div class="potential-counter-item">
+                            <div class="counter-circle">
+                                <h2><span class="counter">99.7</span>%</h2>
+                            </div>
+                            <div class="potential-counter-content">
+                                <h3><i class="fa-regular fa-clock"></i> on-time performance</h3>
+                            </div>
+                        </div>
+                        <!-- Potential Counter Item End -->
+
+                        <!-- Potential Counter Item Start -->
+                        <div class="potential-counter-item">
+                            <div class="counter-circle">
+                                <h2><span class="counter">5</span>K</h2>
+                            </div>
+                            <div class="potential-counter-content">
+                                <h3><i class="fa-solid fa-users"></i> premium passengers</h3>
+                            </div>
+                        </div>
+                        <!-- Potential Counter Item End -->
+                    </div>
+                    <!-- Our Potential Counter End -->
+
+                    <!-- Our Potential Body Start -->
+                    <div class="our-potential-body">
+                        <!-- Potential Body Content Start -->
+                        <div class="potential-body-content">
+                            <h3 class="wow fadeInUp"><i class="fa-solid fa-circle-check"></i> FlightLevel Comfort Guaranteed</h3>
+                            <p class="wow fadeInUp" data-wow-delay="0.2s">Our coaches are maintained to airline standards with regular safety checks and premium amenities for your comfort.</p>
+                        </div>
+                        <!-- Potential Body Content End -->
+
+                        <!-- Potential Body List Start -->
+                        <div class="potential-body-list wow fadeInUp" data-wow-delay="0.4s">
+                            <ul>
+                                <li><i class="fa-solid fa-shield-heart"></i> Regular safety and maintenance checks</li>
+                                <li><i class="fa-solid fa-user-tie"></i> Trained professional drivers and crew</li>
+                                <li><i class="fa-solid fa-headset"></i> 24/7 customer support</li>
+                            </ul>
+                        </div>
+                        <!-- Potential Body List End -->
+                    </div>
+                    <!-- Our Potential Body End -->
+                </div>
+                <!-- Our Potential Content End -->
+            </div>
+
+            <div class="col-lg-6">
+                <!-- Our Potential Image Start -->
+                <div class="our-potential-img">
+                    <figure class="image-anime reveal">
+                        <img src="https://i.pinimg.com/1200x/a0/e5/22/a0e522bf80703041a15f2f8fb9f901bf.jpg" alt="NOVALINE EXPRESS Premium Features">
+                    </figure>
+                </div>
+                <!-- Our Potential Image End -->
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Our Potential End -->
+ <!-- Our Pricing Section Start -->
+<div class="our-pricing bg-section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-5">
+                <!-- Pricing Content Start -->
+                <div class="pricing-content">
+                    <!-- Section Title Start -->
+                    <div class="section-title">
+                        <h3 class="wow fadeInUp">fare classes</h3>
+                        <h2 class="wow fadeInUp" data-wow-delay="0.25s">Choose Your <span>Comfort Level</span></h2>
+                        <p class="wow fadeInUp" data-wow-delay="0.5s">Select from our range of fare classes, each offering different levels of luxury and amenities to suit your travel needs between Nairobi and Meru.</p>
+                    </div>
+                    <!-- Section Title End -->
+
+                    <!-- Pricing Btn Start -->
+                    <div class="pricing-btn wow fadeInUp" data-wow-delay="0.75s">
+                        <a href="#" class="btn-default">book now <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <!-- Pricing Btn End -->
+                </div>
+                <!-- Pricing Content End -->
+            </div>
+
+            <div class="col-lg-7">
+                <!-- Pricing Box List Start -->
+                <div class="pricing-box-list">
+                    <!-- Pricing Box Start -->
+                    <div class="pricing-box wow fadeInUp">
+                        <!-- Pricing Box Content Start -->
+                        <div class="pricing-box-content">
+                            <!-- Pricing Title Start -->
+                            <div class="pricing-title">
+                                <p><i class="fa-solid fa-bus"></i> CLASSIC</p>
+                                <h2><sup>KES</sup>1,500<sub>/seat</sub></h2>
+                            </div>
+                            <!-- Pricing Title End -->
+
+                            <!-- Pricing Button Start -->
+                            <div class="pricing-btn">
+                                <a href="#" class="btn-default">book now <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                            <!-- Pricing Button End -->
+                        </div>
+                        <!-- Pricing Box Content End -->
+
+                        <!-- Pricing List Start -->
+                        <div class="pricing-list">
+                            <ul>
+                                <li><i class="fa-solid fa-check"></i> Comfortable seating</li>
+                                <li><i class="fa-solid fa-check"></i> Air conditioning</li>
+                                <li><i class="fa-solid fa-check"></i> USB charging ports</li>
+                                <li><i class="fa-solid fa-check"></i> Onboard restroom</li>
+                                <li><i class="fa-solid fa-check"></i> Basic refreshments</li>
+                                <li><i class="fa-solid fa-check"></i> Travel insurance</li>
+                            </ul>
+                        </div>
+                        <!-- Pricing List End -->
+                    </div>
+                    <!-- Pricing Box End -->
+
+                    <!-- Pricing Box Start -->
+                    <div class="pricing-box highlighted-box wow fadeInUp" data-wow-delay="0.2s">
+                        <!-- Pricing Box Content Start -->
+                        <div class="pricing-box-content">
+                            <!-- Pricing Title Start -->
+                            <div class="pricing-title">
+                                <p><i class="fa-solid fa-star"></i> PLUS</p>
+                                <h2><sup>KES</sup>2,000<sub>/seat</sub></h2>
+                            </div>
+                            <!-- Pricing Title End -->
+
+                            <!-- Pricing Button Start -->
+                            <div class="pricing-btn">
+                                <a href="#" class="btn-default btn-highlighted">book now <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                            <!-- Pricing Button End -->
+                        </div>
+                        <!-- Pricing Box Content End -->
+
+                        <!-- Pricing List Start -->
+                        <div class="pricing-list">
+                            <ul>
+                                <li><i class="fa-solid fa-check"></i> Extra legroom seats</li>
+                                <li><i class="fa-solid fa-check"></i> High-speed WiFi</li>
+                                <li><i class="fa-solid fa-check"></i> Complimentary meals</li>
+                                <li><i class="fa-solid fa-check"></i> Personal screen</li>
+                                <li><i class="fa-solid fa-check"></i> Priority boarding</li>
+                                <li><i class="fa-solid fa-check"></i> Premium amenities kit</li>
+                            </ul>
+                        </div>
+                        <!-- Pricing List End -->
+                    </div>
+                    <!-- Pricing Box End -->
+
+                    <!-- Pricing Box Start -->
+                    <div class="pricing-box wow fadeInUp" data-wow-delay="0.4s">
+                        <!-- Pricing Box Content Start -->
+                        <div class="pricing-box-content">
+                            <!-- Pricing Title Start -->
+                            <div class="pricing-title">
+                                <p><i class="fa-solid fa-gem"></i> PRO</p>
+                                <h2><sup>KES</sup>2,500<sub>/seat</sub></h2>
+                            </div>
+                            <!-- Pricing Title End -->
+
+                            <!-- Pricing Button Start -->
+                            <div class="pricing-btn">
+                                <a href="booking.html" class="btn-default">book now <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                            <!-- Pricing Button End -->
+                        </div>
+                        <!-- Pricing Box Content End -->
+
+                        <!-- Pricing List Start -->
+                        <div class="pricing-list">
+                            <ul>
+                                <li><i class="fa-solid fa-check"></i> Full recliner seats</li>
+                                <li><i class="fa-solid fa-check"></i> Unlimited WiFi</li>
+                                <li><i class="fa-solid fa-check"></i> Gourmet meal service</li>
+                                <li><i class="fa-solid fa-check"></i> Noise-cancelling headphones</li>
+                                <li><i class="fa-solid fa-check"></i> Personal concierge service</li>
+                                <li><i class="fa-solid fa-check"></i> Lounge access</li>
+                            </ul>
+                        </div>
+                        <!-- Pricing List End -->
+                    </div>
+                    <!-- Pricing Box End -->
+                </div>
+                <!-- Pricing Box List Start -->
+
+                <!-- Pricing Benifit List Start -->
+                <div class="pricing-benefit-list wow fadeInUp" data-wow-delay="0.6s">
+                    <ul>
+                        <li><i class="fa-solid fa-calendar-check"></i> Flexible booking changes</li>
+                        <li><i class="fa-solid fa-lock"></i> No hidden charges</li>
+                        <li><i class="fa-solid fa-mobile-screen-button"></i> Secure online payment</li>
+                    </ul>
+                </div>
+                <!-- Pricing Benifit List End -->
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Our Pricing Section End -->
+
+   <!-- Our Expertise Section Start -->
+<div class="our-expertise">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6">
+                <!-- Our Expertise Content Start -->
+                <div class="our-expertise-content">
+                    <!-- Section Title Start -->
+                    <div class="section-title">
+                        <h3 class="wow fadeInUp">our services</h3>
+                        <h2 class="wow fadeInUp" data-wow-delay="0.25s">Premium Travel <span>Features & Benefits</span></h2>
+                        <p class="wow fadeInUp" data-wow-delay="0.5s">Experience airline-level amenities on the road with our comprehensive range of services designed for your comfort and convenience.</p>
+                    </div>
+                    <!-- Section Title End -->
+
+                    <!-- Expertise Button Start -->
+                    <div class="expertise-btn wow fadeInUp" data-wow-delay="0.75s">
+                        <a href="booking.html" class="btn-default">book now <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <!-- Expertise Button End -->
+                </div>
+                <!-- Our Expertise Content End -->
+            </div>
+
+            <div class="col-lg-6">
+                <div class="expertise-list">
+                    <!-- Expertise Item Start -->
+                    <div class="expertise-item wow fadeInUp">
+                        <div class="expertise-image">
+                            <figure class="image-anime">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk5_v0maZbbwBk1Q4bdXBGusl0Fbhvhddhww&s" alt="Live Coach Tracking">
+                            </figure>
+                        </div>
+                        <div class="expertise-content">
+                            <p><i class="fa-solid fa-location-dot"></i> Live Coach Tracking</p>
+                        </div>
+                    </div>
+                    <!-- Expertise Item End -->
+
+                    <!-- Expertise Item Start -->
+                    <div class="expertise-item wow fadeInUp" data-wow-delay="0.2s">
+                        <div class="expertise-image">
+                            <figure class="image-anime">
+                                <img src="https://img.freepik.com/free-vector/flat-design-online-ticket-illustration_23-2151089593.jpg?semt=ais_hybrid&w=740&q=80" alt="Online Seat Selection">
+                            </figure>
+                        </div>
+                        <div class="expertise-content">
+                            <p><i class="fa-solid fa-chair"></i> Online Seat Selection</p>
+                        </div>
+                    </div>
+                    <!-- Expertise Item End -->
+
+                    <!-- Expertise Item Start -->
+                    <div class="expertise-item wow fadeInUp" data-wow-delay="0.6s">
+                        <div class="expertise-image">
+                            <figure class="image-anime">
+                                <img src="https://absoluit.com/wp-content/uploads/2021/01/route-planning-system-1080x675.png" alt="Route Planning">
+                            </figure>
+                        </div>
+                        <div class="expertise-content">
+                            <p><i class="fa-solid fa-map"></i> Route Planning</p>
+                        </div>
+                    </div>
+                    <!-- Expertise Item End -->
+
+                    <!-- Expertise Item Start -->
+                        <div class="expertise-item wow fadeInUp" data-wow-delay="0.8s">
+                        <div class="expertise-image">
+                            <figure class="image-anime">
+                                <img src="https://media.istockphoto.com/id/1298674881/vector/a-very-relaxed-male-character-sleeping-onboard-travel-concept-a-neck-pillow-and-a-mask-for.jpg?s=612x612&w=0&k=20&c=7LN7EENUdAh_MW-T6nFDUbKw1Vr4uaHTbbeqmarL_8k=" alt="Travel Comfort">
+                            </figure>
+                        </div>
+                        <div class="expertise-content">
+                            <p><i class="fa-solid fa-mattress-pillow"></i> Travel Comfort</p>
+                        </div>
+                    </div>
+                    <!-- Expertise Item End -->
+
+                    <!-- Expertise Item Start -->
+                    <div class="expertise-item wow fadeInUp" data-wow-delay="1s">
+                        <div class="expertise-image">
+                            <figure class="image-anime">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ7AX0H4z_S8HjPLLwrc60Cqi1mJiocWYqQg&s" alt="Safety & Security">
+                            </figure>
+                        </div>
+                        <div class="expertise-content">
+                            <p><i class="fa-solid fa-shield"></i> Safety & Security</p>
+                        </div>
+                    </div>
+                    <!-- Expertise Item End -->
+
+                    <!-- Expertise Item Start -->
+                    <div class="expertise-item wow fadeInUp" data-wow-delay="1.2s">
+                        <div class="expertise-image">
+                            <figure class="image-anime">
+                                <img src="https://img.freepik.com/premium-vector/customer-support-illustration-concept_23152-154.jpg" alt="Customer Service">
+                            </figure>
+                        </div>
+                        <div class="expertise-content">
+                            <p><i class="fa-solid fa-headset"></i> Customer Service</p>
+                        </div>
+                    </div>
+                    <!-- Expertise Item End -->
+
+                    <!-- Expertise Item Start -->
+                    <div class="expertise-item wow fadeInUp" data-wow-delay="1.4s">
+                        <div class="expertise-image">
+                            <figure class="image-anime">
+                                <img src="https://thumbs.dreamstime.com/z/rewards-scheme-customers-marketing-strategy-clients-attraction-loyalty-program-personalized-promotion-use-your-purchase-161716363.jpg" alt="Loyalty Program">
+                            </figure>
+                        </div>
+                        <div class="expertise-content">
+                            <p><i class="fa-solid fa-crown"></i> Loyalty Program</p>
+                        </div>
+                    </div>
+                    <!-- Expertise Item End -->
+
+                    <!-- Expertise Item Start -->
+                    <div class="expertise-item wow fadeInUp" data-wow-delay="1.6s">
+                        <div class="expertise-image">
+                            <figure class="image-anime">
+                                <img src="https://img.freepik.com/free-vector/character-illustration-people-with-global-network-concept_53876-64664.jpg?semt=ais_hybrid&w=740&q=80" alt="Expansion Plans">
+                            </figure>
+                        </div>
+                        <div class="expertise-content">
+                            <p><i class="fa-solid fa-chart-line"></i> Expansion Plans</p>
+                        </div>
+                    </div>
+                    <!-- Expertise Item End -->
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Our Expertise Section End -->
+
+    <!-- How We Work Section Start -->
+<div class="how-we-work">
+    <div class="container">
+        <div class="row section-row align-items-center">
+            <div class="col-lg-6">
+                <!-- Section Title Start -->
+                <div class="section-title">
+                    <h3 class="wow fadeInUp">how it works</h3>
+                    <h2 class="wow fadeInUp" data-wow-delay="0.25s">Easy Steps for <span>Premium Travel</span></h2>
+                </div>
+                <!-- Section Title End -->
+            </div>
+
+            <div class="col-lg-6">
+                <!-- Section Button Start -->
+                <div class="section-btn wow fadeInUp" data-wow-delay="0.5s">
+                    <a href="booking.html" class="btn-default">book now <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <!-- Section Button End -->
+            </div>
+        </div>
+
+        <!-- FONT AWESOME -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+/* HOW IT WORKS - DECENT ICONS */
+.how-work-item .icon-box {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: #f5f7fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.how-work-item .icon-box i {
+    font-size: 28px;
+    color: #000;
+}
+</style>
+
+<div class="row">
+    <div class="col-lg-3 col-md-6">
+        <div class="how-work-item wow fadeInUp">
+            <div class="icon-box">
+                <i class="fa-solid fa-ticket"></i>
+            </div>
+            <div class="how-work-content">
+                <h3><span>01.</span> book online</h3>
+                <p>Select your route, date, and preferred coach class through our secure platform.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-3 col-md-6">
+        <div class="how-work-item wow fadeInUp" data-wow-delay="0.2s">
+            <div class="icon-box">
+                <i class="fa-solid fa-chair"></i>
+            </div>
+            <div class="how-work-content">
+                <h3><span>02.</span> choose seats</h3>
+                <p>Select your preferred seats with our interactive seat map for optimal comfort.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-3 col-md-6">
+        <div class="how-work-item wow fadeInUp" data-wow-delay="0.4s">
+            <div class="icon-box">
+                <i class="fa-solid fa-credit-card"></i>
+            </div>
+            <div class="how-work-content">
+                <h3><span>03.</span> make payment</h3>
+                <p>Secure payment via MPesa, cards, or mobile banking with instant confirmation.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-3 col-md-6">
+        <div class="how-work-item wow fadeInUp" data-wow-delay="0.6s">
+            <div class="icon-box">
+                <i class="fa-solid fa-bus"></i>
+            </div>
+            <div class="how-work-content">
+                <h3><span>04.</span> travel & track</h3>
+                <p>Receive e-ticket and track your coach in real-time with arrival notifications.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+    </div>
+
+    <!-- Scrolling Ticker Start -->
+    <div class="scrolling-ticker work-ticker">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-12">
+                    <!-- Scrolling Ticker Box Start -->
+                    <div class="scrolling-ticker-box">
+                        <!-- Scrolling Ticker Content Start -->
+                        <div class="scrolling-content">
+                            <span><i class="fa-solid fa-asterisk"></i> Nairobi to Meru</span>
+                            <span><i class="fa-solid fa-asterisk"></i> Premium Coaches</span>
+                            <span><i class="fa-solid fa-asterisk"></i> Live Tracking</span>
+                        </div>
+                        <!-- Scrolling Ticker Content End -->
+
+                        <!-- Scrolling Ticker Content Start -->
+                        <div class="scrolling-content">
+                            <span><i class="fa-solid fa-asterisk"></i> Nairobi to Meru</span>
+                            <span><i class="fa-solid fa-asterisk"></i> Premium Coaches</span>
+                            <span><i class="fa-solid fa-asterisk"></i> Live Tracking</span>
+                        </div>
+                        <!-- Scrolling Ticker Content End -->
+                    </div>
+                    <!-- Scrolling Ticker Box End -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Scrolling Ticker End -->
+</div>
+<!-- How We Work Section End -->
+<!-- Company Growth Section Start -->
+<div class="company-growth bg-section">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-5">
+                <!-- Company Growth Image Start -->
+                <div class="company-growth-image">
+                    <figure class="image-anime reveal">
+                        <img src="https://i.pinimg.com/736x/cb/49/37/cb493756fc6c01a35503b5d44fcd7f88.jpg" alt="NOVALINE EXPRESS Growth Journey">
+                    </figure>
+                </div>
+                <!-- Company Growth Image End -->
+            </div>
+
+            <div class="col-lg-7">
+                <!-- Company Growth Content Start -->
+                <div class="company-growth-content">
+                    <!-- Section Title Start -->
+                    <div class="section-title">
+                        <h3 class="wow fadeInUp">our journey</h3>
+                        <h2 class="wow fadeInUp" data-wow-delay="0.25s">Growing Excellence in <span>Premium Travel</span></h2>
+                        <p class="wow fadeInUp" data-wow-delay="0.5s">From our first Nairobi-Meru route to becoming Kenya's premier coach service, we're committed to expanding luxury travel across the nation.</p>
+                    </div>
+                    <!-- Section Title End -->
+
+                    <!-- Company Growth Button Start -->
+                    <div class="company-growth-btn wow fadeInUp" data-wow-delay="0.75s">
+                        <a href="#" class="btn-default">learn more <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <!-- Company Growth Button End -->
+                </div>
+                <!-- Company Growth Content End -->
+            </div>
+
+            <div class="col-lg-12">
+                <!-- Company Growth Box Start -->
+                <div class="company-growth-box">
+                    <!-- Company Growth Item Start -->
+                    <div class="company-growth-item">
+                        <h2><span class="counter">5,000</span>+</h2>
+                        <h3><i class="fa-regular fa-face-smile"></i> happy passengers</h3>
+                        <p>We've transported thousands of satisfied passengers on the Nairobi-Meru route.</p>
+                    </div>
+                    <!-- Company Growth Item End -->
+
+                    <!-- Company Growth Item Start -->
+                    <div class="company-growth-item">
+                        <h2><span class="counter">99.7</span>%</h2>
+                        <h3><i class="fa-regular fa-clock"></i> on-time rate</h3>
+                        <p>Consistent punctuality with industry-leading on-time performance records.</p>
+                    </div>
+                    <!-- Company Growth Item End -->
+
+                    <!-- Company Growth Item Start -->
+                    <div class="company-growth-item">
+                        <h2><span class="counter">4.9</span>/5</h2>
+                        <h3><i class="fa-solid fa-star"></i> customer rating</h3>
+                        <p>Exceptional service quality with premium amenities and comfortable travel.</p>
+                    </div>
+                    <!-- Company Growth Item End -->
+
+                    <!-- Company Growth Item Start -->
+                    <div class="company-growth-item">
+                        <h2><span class="counter">5</span>+</h2>
+                        <h3><i class="fa-solid fa-calendar-check"></i> years service</h3>
+                        <p>Years of experience delivering premium coach services across Kenya.</p>
+                    </div>
+                    <!-- Company Growth Item End -->
+                </div>
+                <!-- Company Growth Box End -->
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Company Growth Section End -->
+
+
+<!-- Gallery Section Start -->
+<div class="gallery-section" style="padding: 80px 0; background: #f8f9fa; overflow: hidden;">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <!-- Section Title Start -->
+                <div class="section-title text-center" style="margin-bottom: 50px;">
+                    <h3 class="wow fadeInUp">our gallery</h3>
+                    <h2 class="wow fadeInUp" data-wow-delay="0.25s">NOVALINE <span>Experience</span></h2>
+                    <p class="wow fadeInUp" data-wow-delay="0.5s">Take a visual journey through our premium coaches and travel experience</p>
+                </div>
+                <!-- Section Title End -->
+            </div>
+        </div>
+    </div>
+
+    <!-- First Row - Right to Left Scrolling -->
+    <div class="gallery-scroll" style="margin-bottom: 30px; position: relative;">
+        <div class="scroll-track right-to-left" style="display: flex; gap: 20px; animation: scrollRightToLeft 40s linear infinite; width: fit-content;">
+            <!-- Gallery Items Row 1 -->
+            <div class="gallery-item" style="min-width: 300px; height: 200px; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                <img src="https://i.pinimg.com/1200x/2a/d0/34/2ad0348e75ac8050a317567e657a859f.jpg" alt="NOVALINE Coach" style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="gallery-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to top, rgba(0,0,0,0.7), transparent); display: flex; align-items: flex-end; padding: 15px; opacity: 0; transition: opacity 0.3s;">
+                    <p style="color: white; margin: 0; font-weight: 600;">Luxury Coach</p>
+                </div>
+            </div>
+            <div class="gallery-item" style="min-width: 350px; height: 200px; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                <img src="https://i.pinimg.com/1200x/d5/6b/d7/d56bd71475d2fcd0fee3d578e096ca7b.jpg" alt="Premium Interior" style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="gallery-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to top, rgba(0,0,0,0.7), transparent); display: flex; align-items: flex-end; padding: 15px; opacity: 0; transition: opacity 0.3s;">
+                    <p style="color: white; margin: 0; font-weight: 600;">Premium Interior</p>
+                </div>
+            </div>
+            <div class="gallery-item" style="min-width: 280px; height: 200px; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                <img src="https://i.pinimg.com/1200x/bb/b6/46/bbb646a77e427e44d27e627b73f576b5.jpg" alt="FlightLevel" style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="gallery-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to top, rgba(0,0,0,0.7), transparent); display: flex; align-items: flex-end; padding: 15px; opacity: 0; transition: opacity 0.3s;">
+                    <p style="color: white; margin: 0; font-weight: 600;">FlightLevel Comfort</p>
+                </div>
+            </div>
+            <div class="gallery-item" style="min-width: 320px; height: 200px; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                <img src="https://i.pinimg.com/736x/79/92/7f/79927f0093c75d1b20089db8cebfc725.jpg" alt="Journey" style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="gallery-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to top, rgba(0,0,0,0.7), transparent); display: flex; align-items: flex-end; padding: 15px; opacity: 0; transition: opacity 0.3s;">
+                    <p style="color: white; margin: 0; font-weight: 600;">Scenic Routes</p>
+                </div>
+            </div>
+            <div class="gallery-item" style="min-width: 300px; height: 200px; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                <img src="https://i.pinimg.com/1200x/5a/da/38/5ada3891fc99a64c73559438b107a63d.jpg" alt="Tracking" style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="gallery-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to top, rgba(0,0,0,0.7), transparent); display: flex; align-items: flex-end; padding: 15px; opacity: 0; transition: opacity 0.3s;">
+                    <p style="color: white; margin: 0; font-weight: 600;">Live Tracking</p>
+                </div>
+            </div>
+            <div class="gallery-item" style="min-width: 350px; height: 200px; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                <img src="https://i.pinimg.com/736x/d8/1d/c7/d81dc7c97171b9f3e80b79b3880733c2.jpg" alt="Booking" style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="gallery-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to top, rgba(0,0,0,0.7), transparent); display: flex; align-items: flex-end; padding: 15px; opacity: 0; transition: opacity 0.3s;">
+                    <p style="color: white; margin: 0; font-weight: 600;">Easy Booking</p>
+                </div>
+            </div>
+            <!-- Duplicate items for seamless loop -->
+            <div class="gallery-item" style="min-width: 300px; height: 200px; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                <img src="https://i.pinimg.com/736x/f4/12/86/f4128616505757e992b1c110da565582.jpg" alt="NOVALINE Coach" style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="gallery-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to top, rgba(0,0,0,0.7), transparent); display: flex; align-items: flex-end; padding: 15px; opacity: 0; transition: opacity 0.3s;">
+                    <p style="color: white; margin: 0; font-weight: 600;">Luxury Coach</p>
+                </div>
+            </div>
+            <div class="gallery-item" style="min-width: 350px; height: 200px; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                <img src="https://i.pinimg.com/1200x/ea/21/36/ea2136e0483f0a11472ab48c4cb303ce.jpg" alt="Premium Interior" style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="gallery-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to top, rgba(0,0,0,0.7), transparent); display: flex; align-items: flex-end; padding: 15px; opacity: 0; transition: opacity 0.3s;">
+                    <p style="color: white; margin: 0; font-weight: 600;">Premium Interior</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Second Row - Left to Right Scrolling -->
+    <div class="gallery-scroll" style="position: relative;">
+        <div class="scroll-track left-to-right" style="display: flex; gap: 20px; animation: scrollLeftToRight 45s linear infinite; width: fit-content;">
+            <!-- Gallery Items Row 2 -->
+            <div class="gallery-item" style="min-width: 320px; height: 220px; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                <img src="https://i.pinimg.com/1200x/f9/f1/cc/f9f1cc9b858cfe622a20bd141530ceed.jpg" alt="Route Planning" style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="gallery-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to top, rgba(0,0,0,0.7), transparent); display: flex; align-items: flex-end; padding: 15px; opacity: 0; transition: opacity 0.3s;">
+                    <p style="color: white; margin: 0; font-weight: 600;">Route Planning</p>
+                </div>
+            </div>
+            <div class="gallery-item" style="min-width: 280px; height: 220px; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                <img src="https://i.pinimg.com/1200x/11/62/7c/11627ca91d62a2ed33b92394ddf27947.jpg" alt="Travel Comfort" style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="gallery-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to top, rgba(0,0,0,0.7), transparent); display: flex; align-items: flex-end; padding: 15px; opacity: 0; transition: opacity 0.3s;">
+                    <p style="color: white; margin: 0; font-weight: 600;">Ultimate Comfort</p>
+                </div>
+            </div>
+            <div class="gallery-item" style="min-width: 300px; height: 220px; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                <img src="https://i.pinimg.com/1200x/a0/e5/22/a0e522bf80703041a15f2f8fb9f901bf.jpg" alt="Safety" style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="gallery-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to top, rgba(0,0,0,0.7), transparent); display: flex; align-items: flex-end; padding: 15px; opacity: 0; transition: opacity 0.3s;">
+                    <p style="color: white; margin: 0; font-weight: 600;">Safety First</p>
+                </div>
+            </div>
+            <div class="gallery-item" style="min-width: 340px; height: 220px; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                <img src="https://i.pinimg.com/1200x/79/e3/e7/79e3e7e08c9dcd73cb32c602d28531db.jpg" alt="Customer Service" style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="gallery-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to top, rgba(0,0,0,0.7), transparent); display: flex; align-items: flex-end; padding: 15px; opacity: 0; transition: opacity 0.3s;">
+                    <p style="color: white; margin: 0; font-weight: 600;">24/7 Support</p>
+                </div>
+            </div>
+            <div class="gallery-item" style="min-width: 300px; height: 220px; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                <img src="https://i.pinimg.com/1200x/d4/9d/f5/d49df5f4798e229fe27454db81a2821c.jpg" alt="Loyalty" style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="gallery-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to top, rgba(0,0,0,0.7), transparent); display: flex; align-items: flex-end; padding: 15px; opacity: 0; transition: opacity 0.3s;">
+                    <p style="color: white; margin: 0; font-weight: 600;">Loyalty Program</p>
+                </div>
+            </div>
+            <div class="gallery-item" style="min-width: 350px; height: 220px; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                <img src="https://i.pinimg.com/1200x/18/5b/ea/185bea38ad8eb773ec253d8d2bce523d.jpg" alt="Expansion" style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="gallery-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to top, rgba(0,0,0,0.7), transparent); display: flex; align-items: flex-end; padding: 15px; opacity: 0; transition: opacity 0.3s;">
+                    <p style="color: white; margin: 0; font-weight: 600;">Nationwide Expansion</p>
+                </div>
+            </div>
+            <!-- Duplicate items for seamless loop -->
+            <div class="gallery-item" style="min-width: 320px; height: 220px; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                <img src="https://i.pinimg.com/736x/15/a1/5f/15a15f653b658e5f350ffd03a030b480.jpg" alt="Route Planning" style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="gallery-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to top, rgba(0,0,0,0.7), transparent); display: flex; align-items: flex-end; padding: 15px; opacity: 0; transition: opacity 0.3s;">
+                    <p style="color: white; margin: 0; font-weight: 600;">Route Planning</p>
+                </div>
+            </div>
+            <div class="gallery-item" style="min-width: 280px; height: 220px; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                <img src="https://i.pinimg.com/736x/fc/19/99/fc19992e4f5a913f7f4604ddf63c6373.jpg" alt="Travel Comfort" style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="gallery-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(to top, rgba(0,0,0,0.7), transparent); display: flex; align-items: flex-end; padding: 15px; opacity: 0; transition: opacity 0.3s;">
+                    <p style="color: white; margin: 0; font-weight: 600;">Ultimate Comfort</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+/* Gallery Scroll Animations */
+@keyframes scrollRightToLeft {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+@keyframes scrollLeftToRight {
+    0% { transform: translateX(-50%); }
+    100% { transform: translateX(0); }
+}
+
+.gallery-scroll {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.gallery-scroll:hover .scroll-track {
+    animation-play-state: paused;
+}
+
+.gallery-item {
+    position: relative;
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: scale(1.05);
+    z-index: 10;
+}
+
+.gallery-item:hover .gallery-overlay {
+    opacity: 1 !important;
+}
+
+.gallery-item img {
+    transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+</style>
+<!-- Gallery Section End -->
+
+
+<!-- Our FAQs Section Start -->
+<div class="our-faqs">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6">
+                <!-- Our FAQs Content Start -->
+                <div class="our-faqs-content">
+                    <!-- Section Title Start -->
+                    <div class="section-title">
+                        <h3 class="wow fadeInUp">FAQ</h3>
+                        <h2 class="wow fadeInUp" data-wow-delay="0.25s">Travel Questions <span>Answered Here</span></h2>
+                    </div>
+                    <!-- Section Title End -->
+
+                    <!-- FAQs CTA Box Start -->
+                    <div class="faqs-cta-box wow fadeInUp" data-wow-delay="0.75s">
+                        <!-- Company Client Images Start -->
+<div class="company-client-images">
+    <div class="client-image">
+        <figure class="image-anime">
+            <img src="https://api.dicebear.com/7.x/adventurer/svg?seed=Winston&backgroundColor=000000&size=150" alt="Happy Passenger">
+        </figure>
+    </div>
+    <div class="client-image">
+        <figure class="image-anime">
+            <img src="https://api.dicebear.com/7.x/adventurer/svg?seed=Zuri&backgroundColor=000000&size=150" alt="Happy Passenger">
+        </figure>
+    </div>
+    <div class="client-image">
+        <figure class="image-anime">
+            <img src="https://api.dicebear.com/7.x/adventurer/svg?seed=Malik&backgroundColor=000000&size=150" alt="Happy Passenger">
+        </figure>
+    </div>
+    <div class="client-image">
+        <figure class="image-anime">
+            <img src="https://api.dicebear.com/7.x/adventurer/svg?seed=Imani&backgroundColor=000000&size=150" alt="Happy Passenger">
+        </figure>
+    </div>
+    <div class="client-image">
+        <figure class="image-anime">
+            <img src="https://api.dicebear.com/7.x/adventurer/svg?seed=Kwame&backgroundColor=000000&size=150" alt="Happy Passenger">
+        </figure>
+    </div>
+</div>
+<!-- Company Client Images End -->
+                        <!-- Company Client Images End -->
+                        <div class="faqs-cta-content">
+                            <h3>Need more information?</h3>
+                            <p>Our team is ready to assist you with any questions.</p>
+                            <a href="tel:+254700000000" class="btn-phone"><i class="fa-solid fa-phone-volume"></i>+254 700 000 000</a>
+                        </div>
+                    </div>
+                    <!-- FAQs CTA Box End -->
+                </div>
+                <!-- Our FAQs Content End -->
+            </div>
+
+            <div class="col-lg-6">
+                <div class="our-faq-section">
+                    <!-- FAQ Accordion Start -->
+                    <div class="faq-accordion" id="faqaccordion">
+                        <!-- FAQ Item Start -->
+                        <div class="accordion-item wow fadeInUp">
+                            <h2 class="accordion-header" id="heading1">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="true" aria-controls="collapse1">
+                                    <i class="fa-solid fa-question-circle"></i> What makes NOVALINE different from regular coaches?
+                                </button>
+                            </h2>
+                            <div id="collapse1" class="accordion-collapse collapse" aria-labelledby="heading1" data-bs-parent="#faqaccordion">
+                                <div class="accordion-body">
+                                    <p>NOVALINE offers FlightLevel comfort with airline-style amenities including WiFi, entertainment systems, gourmet meals, premium seating, and real-time tracking for a luxury travel experience.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ Item End -->
+
+                        <!-- FAQ Item Start -->
+                        <div class="accordion-item wow fadeInUp" data-wow-delay="0.2s">
+                            <h2 class="accordion-header" id="heading2">
+                                <button class="accordion-button " type="button" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
+                                    <i class="fa-solid fa-ticket"></i> How do I book a ticket?
+                                </button>
+                            </h2>
+                            <div id="collapse2" class="accordion-collapse collapse show" aria-labelledby="heading2" data-bs-parent="#faqaccordion">
+                                <div class="accordion-body">
+                                    <p>Book online through our website, via our mobile app, or call our reservations line. You can select seats, make secure payments via MPesa or cards, and receive e-tickets instantly.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ Item End -->
+
+                        <!-- FAQ Item Start -->
+                        <div class="accordion-item wow fadeInUp" data-wow-delay="0.4s">
+                            <h2 class="accordion-header" id="heading3">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+                                    <i class="fa-solid fa-crown"></i> What is the Elite Membership?
+                                </button>
+                            </h2>
+                            <div id="collapse3" class="accordion-collapse collapse" aria-labelledby="heading3" data-bs-parent="#faqaccordion">
+                                <div class="accordion-body">
+                                    <p>Our KES 1,000,000 annual membership offers unlimited travel, priority booking, lounge access, concierge service, and exclusive benefits for premium clients traveling between Nairobi and Meru.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ Item End -->
+
+                        <!-- FAQ Item Start -->
+                        <div class="accordion-item wow fadeInUp" data-wow-delay="0.6s">
+                            <h2 class="accordion-header" id="heading4">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4" aria-expanded="false" aria-controls="collapse4">
+                                    <i class="fa-solid fa-location-dot"></i> Can I track my coach in real-time?
+                                </button>
+                            </h2>
+                            <div id="collapse4" class="accordion-collapse collapse" aria-labelledby="heading4" data-bs-parent="#faqaccordion">
+                                <div class="accordion-body">
+                                    <p>Yes! All NOVALINE coaches have real-time GPS tracking. You can track your coach through our website or mobile app with live ETA updates and arrival notifications.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ Item End -->
+
+                        <!-- FAQ Item Start -->
+                        <div class="accordion-item wow fadeInUp" data-wow-delay="0.8s">
+                            <h2 class="accordion-header" id="heading5">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse5" aria-expanded="false" aria-controls="collapse5">
+                                    <i class="fa-solid fa-map"></i> What are your expansion plans?
+                                </button>
+                            </h2>
+                            <div id="collapse5" class="accordion-collapse collapse" aria-labelledby="heading5" data-bs-parent="#faqaccordion">
+                                <div class="accordion-body">
+                                    <p>We're expanding to Mombasa, Kisumu, Nakuru, and Eldoret routes in 2024, with plans for nationwide coverage and airport transfer services across Kenya.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ Item End -->
+                    </div>
+                    <!-- FAQ Accordion End -->
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Our FAQs Section End -->
+
+<!-- Footer Start -->
+<footer class="main-footer bg-section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <!-- Footer Gallery Start -->
+                <div class="footer-gallery" style="margin-bottom: 40px; text-align: center;">
+                    <h3 style="color: #FFD700; margin-bottom: 25px; font-size: 24px;">Our <span style="color: #ffffff !important;">Fleet Gallery</span></h3>
+                    <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
+                        <div style="width: 120px; height: 80px; border-radius: 8px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.3);">
+                            <img src="https://i.pinimg.com/1200x/2a/d0/34/2ad0348e75ac8050a317567e657a859f.jpg" alt="Fleet" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div style="width: 120px; height: 80px; border-radius: 8px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.3);">
+                            <img src="https://i.pinimg.com/736x/aa/73/ea/aa73ea2a2447efbd825839ae1c6075fd.jpg" alt="Interior" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div style="width: 120px; height: 80px; border-radius: 8px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.3);">
+                            <img src="https://i.pinimg.com/1200x/a0/e5/22/a0e522bf80703041a15f2f8fb9f901bf.jpg" alt="Luxury" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div style="width: 120px; height: 80px; border-radius: 8px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.3);">
+                            <img src="https://i.pinimg.com/736x/cb/49/37/cb493756fc6c01a35503b5d44fcd7f88.jpg" alt="Journey" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div style="width: 120px; height: 80px; border-radius: 8px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.3);">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk5_v0maZbbwBk1Q4bdXBGusl0Fbhvhddhww&s" alt="Tracking" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div style="width: 120px; height: 80px; border-radius: 8px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.3);">
+                            <img src="https://img.freepik.com/free-vector/flat-design-online-ticket-illustration_23-2151089593.jpg?semt=ais_hybrid&w=740&q=80" alt="Booking" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                    </div>
+                </div>
+                <!-- Footer Gallery End -->
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-lg-7 col-md-6">
+                <!-- About Footer Start -->
+                <div class="about-footer">
+                    <!-- Section Title Start -->
+                    <div class="section-title">
+                        <h2>Premium Travel <span style="color: #ffffff !important; background: none !important; -webkit-text-fill-color: #ffffff !important;">Experience</span></h2>
+                        <p style="color: #ffffff; margin-top: 20px;">NOVALINE EXPRESS - Redefining road travel with FlightLevel luxury.</p>
+                    </div>
+                    <!-- Section Title End -->
+                </div>
+                <!-- About Footer End -->
+            </div>
+
+            <div class="col-lg-3 col-md-3">
+                <!-- Footer Contact Information Start -->
+                <div class="footer-contact-info">
+                    <h3 style="color: #FFD700;"><i class="fa-solid fa-location-dot" style="color: #FFD700;"></i> terminals</h3>
+                    <p style="color: #ffffff;">Nairobi Terminal: CBD, Kencom House</p>
+                    <p style="color: #ffffff;">Meru Terminal: Meru Town Center</p>
+                </div>
+                <!-- Footer Contact Information End -->
+
+                <!-- Footer Social Link Start -->
+                <div class="footer-social-links">
+                    <ul>
+                        <li><a href="#" style="color: #ffffff;"><i class="fa-brands fa-facebook-f"></i></a></li>
+                        <li><a href="#" style="color: #ffffff;"><i class="fa-brands fa-twitter"></i></a></li>
+                        <li><a href="#" style="color: #ffffff;"><i class="fa-brands fa-instagram"></i></a></li>
+                        <li><a href="#" style="color: #ffffff;"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                    </ul>
+                </div>
+                <!-- Footer Social Link End -->
+            </div>
+
+            <div class="col-lg-2 col-md-3">
+                <!-- Footer Contact Information Start -->
+                <div class="footer-contact-info" style="word-wrap: break-word; overflow-wrap: break-word;">
+                    <h3 style="color: #FFD700;"><i class="fa-solid fa-phone" style="color: #FFD700;"></i> contact</h3>
+                    <p style="color: #ffffff; margin-bottom: 10px; font-size: 14px; word-break: break-all;">
+                        <i class="fa-regular fa-envelope" style="color: #FFD700; margin-right: 5px;"></i> 
+                        info@novalineexpress.co.ke
+                    </p>
+                    <p style="color: #ffffff; margin-bottom: 10px;">
+                        <i class="fa-solid fa-phone" style="color: #FFD700; margin-right: 5px;"></i> 
+                        <span style="color: #ffffff;">+254 700 000 000</span>
+                    </p>
+                    <p style="color: #ffffff;">
+                        <i class="fa-regular fa-clock" style="color: #FFD700; margin-right: 5px;"></i> 
+                        24/7 Customer Support
+                    </p>
+                </div>
+                <!-- Footer Contact Information End -->
+            </div>
+        </div>
+
+        <!-- Footer Copyright Section Start -->
+        <div class="footer-copyright" style="margin-top: 40px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px;">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <!-- Footer Menu Start -->
+                    <div class="footer-menu">
+                        <ul>
+                            <li><a href="#" style="color: #ffffff;">home</a></li>
+                            <li><a href="#" style="color: #ffffff;">about</a></li>
+                            <li><a href="#" style="color: #ffffff;">coaches</a></li>
+                            <li><a href="#" style="color: #ffffff;">routes</a></li>
+                            <li><a href="#" style="color: #ffffff;">membership</a></li>
+                            <li><a href="#" style="color: #ffffff;">contact</a></li>
+                        </ul>
+                    </div>
+                    <!-- Footer Menu End -->
+                </div>
+
+                <div class="col-md-6">
+                    <!-- Footer Copyright Start -->
+                    <div class="footer-copyright-text">
+                        <p style="color: #ffffff;">© 2026 NOVALINE EXPRESS. Premium FlightLevel Coach Service.</p>
+                    </div>
+                    <!-- Footer Copyright End -->
+                </div>
+            </div>
+        </div>
+        <!-- Footer Copyright Section End -->
+    </div>
+</footer>
+<!-- Footer End -->
+
+    <!-- Jquery Library File -->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <!-- Bootstrap js file -->
+    <script src="js/bootstrap.min.js"></script>
+    <!-- Validator js file -->
+    <script src="js/validator.min.js"></script>
+    <!-- SlickNav js file -->
+    <script src="js/jquery.slicknav.js"></script>
+    <!-- Swiper js file -->
+    <script src="js/swiper-bundle.min.js"></script>
+    <!-- Counter js file -->
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/jquery.counterup.min.js"></script>
+    <!-- Magnific js file -->
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <!-- SmoothScroll -->
+    <script src="js/SmoothScroll.js"></script>
+    <!-- Parallax js -->
+    <script src="js/parallaxie.js"></script>
+    <!-- MagicCursor js file -->
+    <script src="js/gsap.min.js"></script>
+    <script src="js/magiccursor.js"></script>
+    <!-- Text Effect js file -->
+    <script src="js/SplitText.js"></script>
+    <script src="js/ScrollTrigger.min.js"></script>
+    <!-- YTPlayer js File -->
+    <script src="js/jquery.mb.YTPlayer.min.js"></script>
+    <!-- Wow js file -->
+    <script src="js/wow.js"></script>
+    <!-- Main Custom js file -->
+    <script src="js/function.js"></script>
+    <script src="https://demo.awaikenthemes.com/assets/js/theme-panel.js"></script>
+</body>
+
+</html>
